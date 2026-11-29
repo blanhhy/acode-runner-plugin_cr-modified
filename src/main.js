@@ -2,17 +2,9 @@ import plugin from '../plugin.json';
 import LanguageRunners from './languageRunners';
 
 const CLICK_RUN_PLUGIN_ID = 'acode.plugin.clickrun';
+const LOG_PREFIX = "[Runner (mod)] "
 
 const languageRunners = new LanguageRunners();
-
-function logInfo(message, error) {
-  const text = `[runner] ${message}${error ? `: ${error}` : ''}`;
-  try {
-    log('info', text);
-  } catch (e) {
-    console.log(text);
-  }
-}
 
 class RunnerPlugin {
 
@@ -22,7 +14,7 @@ class RunnerPlugin {
       languageRunners.init();
       this.initRunner();
     } catch (error) {
-      console.error('Error initializing runner plugin:', error);
+      console.error(`${LOG_PREFIX}Error initializing runner plugin:`, error);
     }
   }
 
@@ -34,10 +26,8 @@ class RunnerPlugin {
       return;
     }
 
-    logInfo('Click Run is not loaded yet, waiting for it...');
-
     if (typeof acode.waitForPlugin !== 'function') {
-      logInfo('acode.waitForPlugin is unavailable, using the built-in run button');
+      console.log(`${LOG_PREFIX}Fallback to the built-in play button`);
       this.setupPlayButton();
       return;
     }
@@ -48,21 +38,18 @@ class RunnerPlugin {
         if (api) {
           this.useRunButton(api);
         } else {
-          logInfo('Click Run is loaded but has no runButton module, using the built-in run button');
+          console.log(`${LOG_PREFIX}Fallback to the built-in play button`);
           this.setupPlayButton();
         }
       })
       .catch(() => {
-        logInfo('Click Run is not installed, using the built-in run button');
+        console.log(`${LOG_PREFIX}Fallback to the built-in play button`);
         this.setupPlayButton();
       });
   }
 
   useRunButton(runButton) {
     if (this.destroyed) return;
-
-    logInfo('registering language runners with Click Run');
-
     this.runButtonDisposers = [];
 
     for (const [id, runner] of languageRunners.getAllRunners()) {

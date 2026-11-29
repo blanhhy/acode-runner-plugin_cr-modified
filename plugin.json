@@ -1,18 +1,18 @@
 {
   "$schema": "https://acode.app/schema/plugin/v0.1.0.json",
-  "id": "acode.runner.plugin",
-  "name": "Runner",
+  "id": "acode.runner.plugin.crmod",
+  "name": "Runner (mod)",
   "main": "main.js",
-  "version": "1.0.5",
-  "repository": "https://github.com/Acode-Foundation/acode-runner-plugin.git",
+  "version": "1.0.6",
+  "repository": "https://github.com/blanhhy/acode-runner-plugin_cr-modified.git",
   "icon": "icon.png",
   "minVersionCode": 963,
   "license": "MIT",
-  "keywords": ["runner", "code runner", "code execution"],
+  "keywords": ["runner", "code runner", "code execution", "clickrun"],
   "price": 0,
   "author": {
-    "name": "Raunak",
-    "email": "raunak@bajrangcoder.dev",
-    "github": "bajrangCoder"
+    "name": "Sharan Rai",
+    "email": "balancestar676@qq.com",
+    "github": "blanhhy"
   }
 }

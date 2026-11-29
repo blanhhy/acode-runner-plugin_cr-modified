@@ -1,57 +1,16 @@
-# Runner Plugin
+# Runner Plugin (modified)
 
-A powerful code runner plugin for Acode that adds a **play button** to execute different programming languages with just a click! Built using Acode's builtin terminal API so you don't need termux.
+If you have [Runner](https://acode.app/plugin/acode.runner.plugin) installed while also using [LÖVE Launcher](https://acode.app/plugin/acode.plugin.lovelauncher) + [Click Run](https://acode.app/plugin/acode.plugin.clickrun), you might notice two [**▶**] buttons appearing on the screen when opening a `.lua` file within a LÖVE project.
 
-> [!Important]
-> Ensure Acode's built-in terminal is configured(setup) before using this plugin, otherwise the run button will not appear.
-> To enable: open Acode → Menu(three dots) → Terminal, then it will start installation if not installed. Restart Acode if the run button doesn't show after that.
+Don't worry—**Click Run** is designed specifically to address this issue.
 
-> [!Note]
-> If [Click Run](https://github.com/blanhhy/acode-plugin-click-run) is installed, the language runners are registered into its single play button instead of adding their own, so a project runner and a language runner can share one menu. Without Click Run the plugin falls back to its own play button.
+This plugin is a modified version of **Runner**, adapted to integrate with the **Click Run** execution menu. In standard use, it functions exactly like the original; however, in the scenario described above, all runners are consolidated into the menu—just as shown in the screenshots provided in the **Click Run** README.
 
-## ✨ Features
+>[!Note]  
+> This version can also run as a standalone plugin—if **Click Run** is not installed, it reverts to the original logic.
 
-- **🎯 One-Click Execution** - Simply click the play button to run your code
-- **💾 Smart File Handling** - Runs unsaved files, remote files, and files from terminal home
-- **🎨 Beautiful Output** - Colored terminal output with clear success/failure indicators
-- **📦 Auto-Installation** - Automatically offers to install missing language packages
+---
 
-## 🛠️ Supported Languages
-
-| Language         | Extensions                    | Status |
-| ---------------- | ----------------------------- | ------ |
-| **Python**       | `.py`, `.pyw`                 | ✅     |
-| **C**            | `.c`                          | ✅     |
-| **C++**          | `.cpp`, `.cxx`, `.cc`, `.c++` | ✅     |
-| **Java**         | `.java`                       | ✅     |
-| **Go**           | `.go`                         | ✅     |
-| **PHP**          | `.php`                        | ✅     |
-| **Ruby**         | `.rb`                         | ✅     |
-| **Rust**         | `.rs`                         | ✅     |
-| **Lua**          | `.lua`                        | ✅     |
-| **Luau**         | `.luau`                       | ✅     |
-| **Dart**         | `.dart`                       | ✅     |
-| **Shell Script** | `.sh`, `.bash`                | ✅     |
-
-### 🔮 Want More Languages?
-
-Can't find your favorite programming language? **Open a feature request** and we'll add it! We're constantly expanding language support based on community needs.
-
-## 🚀 How It Works
-
-1. **Open any supported code file** in Acode
-2. **Click the play button** (▶️) in the editor
-3. **Watch your code run** in the integrated terminal
-4. **Get instant feedback** with colored success/error messages
-
-## 🤝 Contributing
-
-Found a bug or want to contribute?
-
-- **Report Issues** - Use GitHub issues for bug reports
-- **Feature Requests** - Suggest new languages or features
-- **Pull Requests** - Code contributions are welcome!
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+For more information, please refer to:
+-  [Runner](https://acode.app/plugin/acode.runner.plugin)
+-  [Click Run](https://acode.app/plugin/acode.plugin.clickrun)
