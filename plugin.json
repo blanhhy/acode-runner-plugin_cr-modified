@@ -3,6 +3,8 @@
   "id": "acode.runner.plugin.crmod",
   "name": "Runner (mod)",
   "main": "main.js",
+  "readme": "readme.md",
+  "changelogs": "changelog.md",
   "version": "1.0.6",
   "repository": "https://github.com/blanhhy/acode-runner-plugin_cr-modified.git",
   "icon": "icon.png",
